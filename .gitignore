@@ -1,0 +1,13 @@
+# Local Gradle and Minecraft outputs
+.gradle/
+build/
+run/
+out/
+*.class
+
+# Editor and operating system files
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
