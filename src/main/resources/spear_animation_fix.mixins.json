@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "spearanimationfix.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": [
+    "FirstPersonStabMixin",
+    "ThirdPersonStabMixin",
+    "LivingEntityStabMixin",
+    "SwingDescriptionMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

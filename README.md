@@ -4,7 +4,7 @@ A client-side Minecraft mod that fixes lingering spear stab animations when you 
 
 ## Source
 
-The Java files are preserved from the source archive. This snapshot lacks build files and mod metadata, so it cannot be built on its own. To play with the mod, install the compiled release for your Minecraft version and mod loader.
+The source archive includes Java code, Fabric mod metadata, and the mod icon. This snapshot lacks the build files needed to build it on its own. To play with the mod, install the compiled release for your Minecraft version and mod loader.
 
 ## Reporting bugs
 
