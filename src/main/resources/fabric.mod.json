@@ -3,7 +3,7 @@
   "id": "spear_animation_fix",
   "version": "1.0.1",
   "name": "Spear Animation Fix",
-  "description": "Prevents a spear jab pose from carrying over onto other items.\n\nhttps://modrinth.com/project/spear-animation-fix",
+  "description": "Stops the spear jab animation from carrying over to the next item when you switch slots.",
   "authors": [
     "Cxebby"
   ],
@@ -19,6 +19,6 @@
   },
   "icon": "assets/spear_animation_fix/icon.png",
   "contact": {
-    "homepage": "https://modrinth.com/project/spear-animation-fix"
+    "sources": "https://github.com/cxebbxd-blip/Spear-Animation-Fix"
   }
 }

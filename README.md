@@ -1,15 +1,17 @@
 # Spear Animation Fix
 
-A client-side Minecraft mod that fixes lingering spear stab animations when you switch items. It checks the held item against the one that started the stab in both first-person and third-person views.
+Ever switched from a spear to a block mid-jab and watched the block finish the stab? This fixes that.
 
-## Source
+`Minecraft 26.3` · `Fabric Loader 0.20.1+` · `Java 25` · `Client-side`
 
-The source archive includes Java code, Fabric mod metadata, and the mod icon. This snapshot lacks the build files needed to build it on its own. To play with the mod, install the compiled release for your Minecraft version and mod loader.
+The mod remembers which item started the jab. If you switch items halfway through, the new item skips the rest of that animation. It works in first and third person.
 
-## Reporting bugs
+## Trying it out
 
-Use the [issue tracker](https://github.com/cxebbxd-blip/Spear-Animation-Fix/issues). Include your Minecraft version, mod loader and version, and the steps to reproduce the animation issue.
+This repo contains the source code. There's no public download yet.
 
-## License
+## Still seeing it?
 
-[MIT](LICENSE)
+Try the [quick checks](docs/manual-testing.md) in both camera views. If the animation still carries over, [open an issue](https://github.com/cxebbxd-blip/Spear-Animation-Fix/issues/new) with your Minecraft and Fabric Loader versions, what you switched to and which view you were in.
+
+[MIT license](LICENSE)
