@@ -1,0 +1,26 @@
+name: Check the Fabric build
+on:
+  create:
+  push:
+    branches: [check/spear-gradle]
+    paths-ignore: ['**.md']
+permissions:
+  contents: read
+concurrency:
+  group: spear-check-${{ github.sha }}
+  cancel-in-progress: true
+jobs:
+  build:
+    if: github.ref == 'refs/heads/check/spear-gradle'
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '25'
+      - run: ./gradlew --no-daemon build
+      - run: jar tf build/libs/spear-animation-fix-*.jar | grep -Fx fabric.mod.json
