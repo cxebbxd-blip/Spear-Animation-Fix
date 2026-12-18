@@ -6,9 +6,14 @@ Ever switched from a spear to a block mid-jab and watched the block finish the s
 
 The mod remembers which item started the jab. If you switch items halfway through, the new item skips the rest of that animation. It works in first and third person.
 
-## Trying it out
+## Build it yourself
 
-This repo contains the source code. There's no public download yet.
+Use JDK 25 and run the Gradle wrapper from the project folder.
+
+- Windows — `.\gradlew.bat build`
+- macOS or Linux — `./gradlew build`
+
+The JAR goes in `build/libs/`. Drop it into the `mods` folder of a Fabric 26.3 instance.
 
 ## Still seeing it?
 

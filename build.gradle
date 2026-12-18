@@ -1,0 +1,19 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.17.21'
+}
+
+def metadata = new groovy.json.JsonSlurper().parse(file('src/main/resources/fabric.mod.json'))
+group = 'dev.cxebby'
+version = "${metadata.version}+mc${metadata.depends.minecraft}"
+
+dependencies {
+    minecraft "com.mojang:minecraft:${metadata.depends.minecraft}"
+    implementation 'net.fabricmc:fabric-loader:0.20.1'
+}
+
+java.toolchain.languageVersion = JavaLanguageVersion.of(25)
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 25
+    options.encoding = 'UTF-8'
+}
